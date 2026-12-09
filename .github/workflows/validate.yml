@@ -6,7 +6,11 @@ on:
       - 'ci-validate/runner-probe'
 
 jobs:
-  probe:
-    runs-on: ubuntu-latest
+  probe-intel:
+    runs-on: macos-15-intel
     steps:
-      - run: echo "ok"
+      - run: sw_vers; swift --version
+  probe-13:
+    runs-on: macos-13
+    steps:
+      - run: sw_vers; swift --version
