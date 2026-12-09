@@ -1,0 +1,12 @@
+name: Runner Probe
+
+on:
+  push:
+    branches:
+      - 'ci-validate/runner-probe'
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "ok"
